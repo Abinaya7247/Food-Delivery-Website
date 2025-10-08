@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ restaurant.name }}</title></head>
+<body>
+  <h2>{{ restaurant.name }}</h2>
+  <h4>Menu</h4>
+  <ul>
+    {% for item in menu %}
+      <li>{{ item.name }} - ₹{{ item.price }} <a href="/order/{{ item.id }}">Order</a></li>
+    {% endfor %}
+  </ul>
+  <a href="/">Back to Restaurants</a>
+</body>
+</html>

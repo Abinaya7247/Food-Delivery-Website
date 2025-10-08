@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Food Delivery</title></head>
+<body>
+  <h1>Welcome to Food Delivery</h1>
+  <h3>Select a Restaurant</h3>
+  <ul>
+    {% for r in restaurants %}
+      <li><a href="/restaurant/{{ r.id }}">{{ r.name }}</a></li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
